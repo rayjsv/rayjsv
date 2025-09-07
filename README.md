@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi there 👋  
+
+I'm Rejaswi, a computer science undergrad exploring programming and software development.
+This space is where I'll be sharing my practice, experiments and progress.
+
+🌱 Currently learning: Python (beginner–intermediate), exploring C++, brushing up C
+⚡ Interests: AI, data science and cool collaborative projects
 
 <!--
 **rayjsv/rayjsv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
