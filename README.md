@@ -3,7 +3,6 @@
 I'm Rejaswi, a computer science undergrad exploring programming and software development.
 This space is where I'll be sharing my practice, experiments and progress.
 
-🌱 Currently learning: Python (beginner–intermediate), exploring C++, brushing up C
 💡 Interests: AI, data science and cool collaborative projects
 
 <!--
